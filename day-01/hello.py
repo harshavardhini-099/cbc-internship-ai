@@ -3,7 +3,7 @@ import platform
 from datetime import date
 
 name = "Harsha"         
-goal = "learn AI and build AI apllications"  
+goal = "learn AI and build AI applications"  
 
 print(f"Hi, I am {name}. Today is {date.today():%d %b %Y}.")
 print(f"My goal for this internship: {goal}.")
