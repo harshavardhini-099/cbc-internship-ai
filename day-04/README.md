@@ -8,10 +8,11 @@ What it printed:
 -Test accuracy: 100%.
 -Tiny train accuracy: 100%, test accuracy: 56.7%.
 
-What I learned: How to evaluate model performance.
-Why overfitting happens with small training data.
-Confusion matrix, precision and recall.
-Overfitting: good training accuracy but poor test accuracy.
+What I learned: 
+-How to evaluate model performance.
+-Why overfitting happens with small training data.
+-Confusion matrix, precision and recall.
+-Overfitting: good training accuracy but poor test accuracy.
 
 ![output](output_day4.png)
 
