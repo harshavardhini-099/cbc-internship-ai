@@ -16,7 +16,7 @@ with open("day-08/prompts.md", "w") as f:
         f.write(f"## {name}\n\n```\n{p}\n```\n\nReply:\n\n(paste the model reply here)\n\n")
 print("Saved", len(prompts), "prompts to day-08/prompts.md")
 
-# Paste the reply you got for the JSON prompt here and check it:
+
 reply = '{"name": "Asha", "city": "Chennai", "skills": ["Python", "SQL"]}'
 data = json.loads(reply)                     # fails loudly if the reply is not valid JSON
 missing = [k for k in ("name", "city", "skills") if k not in data]
