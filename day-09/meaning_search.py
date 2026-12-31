@@ -7,7 +7,6 @@ from sklearn.metrics.pairwise import cosine_similarity
 faq = pd.read_csv("data/faq.csv")
 docs = faq["question"].tolist()
 
-# whole words + character pieces (3 to 5 letters), so "fee" also matches "fees"
 vec = make_union(
         TfidfVectorizer(stop_words="english", sublinear_tf=True),                      # whole words
         TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), sublinear_tf=True))    # word pieces: fee ~ fees
